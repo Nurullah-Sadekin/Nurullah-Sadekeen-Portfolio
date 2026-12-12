@@ -245,7 +245,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
 .case-media { min-height: 100%; display: flex; align-items: flex-start; padding: 32px 0 32px 32px; }
 .case:nth-child(even) .case-media { padding: 32px 32px 32px 0; }
 .case-media img { width: 100%; height: auto; border-radius: 12px; position: sticky; top: 88px; border: 1px solid var(--border); }
-.case-media .case-tile { flex: 1; align-self: flex-start; border-radius: 12px; aspect-ratio: 5 / 3; min-height: 0; position: sticky; top: 88px; }
+.case-media .case-tile { flex: none; width: 100%; height: auto; align-self: flex-start; border-radius: 12px; aspect-ratio: 5 / 3; min-height: 0; position: sticky; top: 88px; }
 .case-tile {
     height: 100%; min-height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
     color: #fff; text-align: center; padding: 24px;
