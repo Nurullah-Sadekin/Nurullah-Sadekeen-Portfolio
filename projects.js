@@ -4,6 +4,20 @@ const PLAY = 'https://play.google.com/store/apps/details?id=';
 const PROJECTS = [
     // Fintech
     {
+        name: 'Krybon mobile app', cat: 'fintech', icon: 'krybon', org: 'Krybon Exchange LLC',
+        period: 'Jan 2026 – now', commits: '620+', installs: '10K+',
+        role: 'Main Flutter developer',
+        text: 'Crypto exchange app: wallets with deposit and withdrawal, spot trading, real-time candle charts, convert, KYC, notifications and token-based sign-in with silent renewal.',
+        tags: ['Flutter', 'Clean Architecture', 'Real-time charts'], links: [['play', PLAY + 'com.krybon'], ['web', 'https://krybon.com/']]
+    },
+    {
+        name: 'Krybon backend and web', cat: 'fintech', icon: 'krybon', org: 'Krybon Exchange LLC',
+        period: 'Aug 2026 – now', commits: '1,100+', installs: null,
+        role: 'Backend and web engineer',
+        text: 'Go backend (convert, wallet history, live feeds over SSE, revenue dashboard), the custody node for EVM deposits and withdrawals, the market price service, the React admin and the Next.js customer site.',
+        tags: ['Go', 'Next.js', 'React', 'SSE', 'Docker'], links: [['web', 'https://krybon.com/']]
+    },
+    {
         name: 'Sheba Pay SDK', cat: 'fintech', icon: null, org: 'Sheba Fintech Ltd',
         period: 'Dec 2024 – Jan 2026', commits: '1,100+', installs: null,
         role: 'Main Flutter engineer on the SDK',
@@ -12,14 +26,14 @@ const PROJECTS = [
     },
     {
         name: 'sManager', cat: 'fintech', icon: 'smanager', org: 'Sheba Platform Ltd',
-        period: 'May 2025 – Mar 2026', commits: '160+', installs: '1M+',
+        period: 'May 2025 – Nov 2026', commits: '200+', installs: '1M+',
         role: 'Sheba Pay features inside the app',
         text: 'Business app for small merchants. I built the Sheba Pay home screen, bill-payment services, transaction history with date and type filters, supplier payment with OTP, and wrote the KYC and user-journey documentation.',
         tags: ['Flutter', 'Bill payment', 'Transactions'], links: [['play', PLAY + 'xyz.sheba.managerapp'], ['apple', 'https://apps.apple.com/vn/app/sheba-manager/id6738626092']]
     },
     {
         name: 'Sheba.xyz', cat: 'fintech', icon: 'shebaxyz', org: 'Sheba Platform Ltd',
-        period: 'Jan 2025 – Dec 2025', commits: '140+', installs: '1M+',
+        period: 'Jan 2025 – Dec 2026', commits: '210+', installs: '1M+',
         role: 'Wallet integration and releases',
         text: 'Service marketplace for households. I integrated the Sheba Pay wallet and KYC submission, reworked the checkout coupon card, added a VPN connection gate, moved the app to Android SDK 35 and shipped the releases.',
         tags: ['Flutter', 'Wallet', 'Release'], links: [['play', PLAY + 'xyz.sheba.customersapp'], ['apple', 'https://apps.apple.com/vn/app/sheba-xyz-service-platform/id1399019504']]
@@ -47,7 +61,7 @@ const PROJECTS = [
     },
     {
         name: 'DigiGO', cat: 'fintech', icon: 'digigo', org: 'Sheba Platform Ltd',
-        period: 'Apr 2025 – May 2026', commits: '55+', installs: '10K+',
+        period: 'Apr 2025 – Oct 2026', commits: '60+', installs: '10K+',
         role: 'Stability and release work',
         text: 'HR and payroll app for companies. I added Firebase Crashlytics, fixed notification and pagination handling, cleaned up the API layer and prepared release builds.',
         tags: ['Flutter', 'Crashlytics', 'Refactoring'], links: [['play', PLAY + 'xyz.sheba.emanager'], ['apple', 'https://apps.apple.com/vn/app/digigo-hr-management-app/id1491939278']]
@@ -124,6 +138,13 @@ const PROJECTS = [
         tags: ['Flutter', 'Riverpod', 'Socket.IO'], links: [['play', PLAY + 'com.walima.matrimony']]
     },
     {
+        name: 'B-Haat platform', cat: 'commerce', icon: null, org: 'B-Haat (SaaS) · live shop: Bhaishops',
+        period: 'Oct 2026 – now', commits: '230+', installs: null,
+        role: 'Full-stack developer',
+        text: 'Online shop SaaS. Go backend for catalogue, checkout, orders, stock, delivery and promotions; Next.js storefront with Meta Pixel, Google Analytics, Clarity and Sentry; React merchant dashboard with a sales and marketing view.',
+        tags: ['Go', 'Next.js', 'React', 'Sentry', 'Clarity'], links: [['web', 'https://bhaishops.com']]
+    },
+    {
         name: 'B-Haat Merchant', cat: 'commerce', icon: null, org: 'B-Haat',
         period: 'Oct 2026 – now', commits: '30+', installs: null,
         role: 'Flutter developer',
@@ -136,13 +157,6 @@ const PROJECTS = [
         role: 'Flutter developer',
         text: 'Fax, scan, PDF and resume app. I built Google and Apple sign-in, OTP verification, premium plans with coupons, and payments through Apple Pay, PayPal and Stripe.',
         tags: ['Flutter', 'Apple Pay', 'Stripe'], links: [['play', PLAY + 'com.adbiyas.sendify']]
-    },
-    {
-        name: 'Krybon', cat: 'commerce', icon: null, org: 'Krybon Exchange',
-        period: '2026', commits: null, installs: null,
-        role: 'Mobile and release work',
-        text: 'Exchange platform. I work on the mobile side and on release planning and documentation for the production launch.',
-        tags: ['Flutter', 'Release'], links: [['web', 'https://krybon.com/']]
     },
 
     // Own products & open source
@@ -164,7 +178,7 @@ const PROJECTS = [
 
 const CATEGORIES = [
     ['all', 'All'],
-    ['fintech', 'Fintech'],
+    ['fintech', 'Fintech & crypto'],
     ['health', 'HealthTech'],
     ['edtech', 'EdTech'],
     ['mobility', 'Mobility'],
