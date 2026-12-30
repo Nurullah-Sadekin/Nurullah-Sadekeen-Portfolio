@@ -1,4 +1,4 @@
-// Full project catalogue. Commit counts and periods come from my own commits in each repository.
+// Full project catalogue. Commit counts come from my own commits in each repository; periods match the Experience section.
 const PLAY = 'https://play.google.com/store/apps/details?id=';
 
 const PROJECTS = [
@@ -19,7 +19,7 @@ const PROJECTS = [
     },
     {
         name: 'Sheba Pay SDK', cat: 'fintech', icon: null, org: 'Sheba Fintech Ltd',
-        period: 'Dec 2024 – Jan 2026', commits: '1,100+', installs: null,
+        period: 'Dec 2024 – Mar 2026', commits: '1,100+', installs: null,
         role: 'Main Flutter engineer on the SDK',
         text: 'E-money SDK that runs inside sManager, Sheba.xyz and DigiGO: send money, add money, bank linking, bill payment, recharge, OTP and PIN flows, KYC and the prepaid-card journey.',
         tags: ['Flutter SDK', 'Payments', 'KYC', 'Riverpod'], links: []
@@ -77,15 +77,15 @@ const PROJECTS = [
     // Health
     {
         name: 'Daktar-e', cat: 'health', icon: 'daktare', org: 'Healthcare Information System Ltd',
-        period: 'Apr 2026 – now', commits: '900+', installs: '100K+',
-        role: 'Flutter developer (contract)',
+        period: 'Jun 2026 – now', commits: '900+', installs: '100K+',
+        role: 'Consultant, Flutter (contract)',
         text: 'Patient telemedicine app. I work on instant consultation calls, pathology sample collection and tracking, insurance payments and claims, subscriptions, family health records and the appointment booking flow.',
         tags: ['Flutter', 'Riverpod', 'Video calls', 'Payments'], links: [['play', PLAY + 'com.hislbd.daktarbhai'], ['apple', 'https://apps.apple.com/us/app/daktar-e/id1489638121']]
     },
     {
         name: 'MDaktar', cat: 'health', icon: 'mdaktar', org: 'Healthcare Information System Ltd',
-        period: 'Mar 2026 – now', commits: '470+', installs: '1K+',
-        role: 'Flutter developer (contract)',
+        period: 'Jun 2026 – now', commits: '470+', installs: '1K+',
+        role: 'Consultant, Flutter (contract)',
         text: 'Doctor and pharmacist app. I built Voice Rx (dictate a prescription by voice), the prescription editor, pharmacist flow, practitioner schedule, session handling, and the automated Play Store and App Store release setup.',
         tags: ['Flutter', 'Voice Rx', 'CI/CD'], links: [['play', PLAY + 'hislbd.mdaktar'], ['apple', 'https://apps.apple.com/us/app/mdaktar/id6761079835']]
     },
@@ -100,7 +100,7 @@ const PROJECTS = [
     },
     {
         name: 'Softmax Online School', cat: 'edtech', icon: 'softmax', org: 'Softmax Ltd',
-        period: 'Mar 2024 – Jan 2025', commits: '1,200+', installs: '100K+',
+        period: 'Feb 2024 – Dec 2024', commits: '1,200+', installs: '100K+',
         role: 'Senior Software Engineer',
         text: 'Learning app for engineering students. I built HLS video playback with quality selection, video download and offline viewing, OTP autofill, e-books, audio, events and push notifications.',
         tags: ['Flutter', 'HLS', 'Offline video'], links: [['play', PLAY + 'com.soslearning.softmax']]
@@ -116,17 +116,17 @@ const PROJECTS = [
     // Mobility
     {
         name: 'Shuttle', cat: 'mobility', icon: 'shuttle', org: 'Shuttle',
-        period: 'May 2022 – Jan 2024', commits: '120+', installs: '50K+',
+        period: 'Jan 2021 – Jan 2024', commits: '120+', installs: '50K+',
         role: 'Software Engineer',
         text: 'Pick and drop, car rental and travel packages. I built the rental booking flow, pickup and drop-off with maps, booking summary, partial payment, payment status and the My Trips screens.',
-        tags: ['Flutter', 'Google Maps', 'Payments'], links: [['play', PLAY + 'com.easytransport.shuttle'], ['apple', 'https://apps.apple.com/us/app/shuttle-pick-drop-service/id1459741215']]
+        tags: ['Flutter', 'Google Maps', 'Payments'], links: [['play', PLAY + 'com.easytransport.shuttle']]
     },
     {
         name: 'Partner App by Shuttle', cat: 'mobility', icon: 'shuttle-partner', org: 'Shuttle',
         period: '2022 – 2023', commits: null, installs: '1K+',
         role: 'Software Engineer',
         text: 'Driver app for daily routes, trip details and transit operations.',
-        tags: ['Flutter', 'Maps'], links: [['play', PLAY + 'com.easytransport.shuttle.driver'], ['apple', 'https://apps.apple.com/us/app/partner-app-by-shuttle/id1619924316']]
+        tags: ['Flutter', 'Maps'], links: [['play', PLAY + 'com.easytransport.shuttle.driver']]
     },
 
     // Commerce & social
