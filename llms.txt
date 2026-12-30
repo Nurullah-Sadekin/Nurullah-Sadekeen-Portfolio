@@ -1,0 +1,20 @@
+# Nurullah Sadekeen
+
+> Senior Flutter engineer in Dhaka, Bangladesh (GMT+6), with 8+ years of Android and iOS apps for payments, telemedicine, transport and education. Also builds Go backends and web apps.
+
+Clients can book five services: build a new app, fix or finish an app, add payments or KYC, publish to the stores, and advice or a code audit. Scope and price are agreed before any work starts. Bookings go by email or WhatsApp from the home page.
+
+## Pages
+
+- [Home](https://nurullahsadekeen.online/): short introduction, three apps and the booking form
+- [Work](https://nurullahsadekeen.online/work.html): eight main projects with role, dates and store links, then the full project list
+- [Services](https://nurullahsadekeen.online/services.html): what each service covers and how the work goes
+- [About](https://nurullahsadekeen.online/about.html): experience, contract work, tools and education
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/nurullah-sadekeen/)
+- [GitHub](https://github.com/Nurullah-Sadekin)
+- [Upwork](https://www.upwork.com/freelancers/mobileappflutter)
+- [Fiverr](https://www.fiverr.com/sellers/nurullahsadekin/)
+- [ns_player on pub.dev](https://pub.dev/packages/ns_player)

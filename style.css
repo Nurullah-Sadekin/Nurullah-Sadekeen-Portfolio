@@ -74,6 +74,14 @@ h2 { font-size: clamp(36px, min(5.2vw, 9.6vh), 88px); }
 canvas, .wash, .poster { display: none; }
 .panel { position: relative; padding: 110px var(--pad) 70px; }
 .panel .flat { width: min(250px, 62vw); height: auto; margin-top: 40px; border-radius: 34px; border: 9px solid #150a33; display: block; }
+@media (min-width: 821px) and (min-aspect-ratio: 95/100) {   /* the phone stands beside the text */
+  html:not(.story-on) .stage { position: relative; }
+  html:not(.story-on) .panel { min-height: 700px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  html:not(.story-on) .panel > :not(.flat) { max-width: min(50vw, 720px); }
+  html:not(.story-on) .panel .flat { position: absolute; top: 50%; right: 15vw; height: 560px; width: auto; margin: 0; transform: translateY(-50%) rotate(4deg); }
+  html:not(.story-on) #p-home .flat { display: none; }
+  html:not(.story-on) .poster { display: block; position: absolute; top: 0; right: 4vw; height: 700px; width: auto; }
+}
 html:not(.story-on) #p-shuttle { background: var(--violet); }
 html:not(.story-on) #p-mdaktar { background: var(--mint); }
 html:not(.story-on) #p-sendify { background: var(--blue); }
