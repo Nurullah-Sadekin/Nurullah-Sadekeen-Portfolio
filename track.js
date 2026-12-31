@@ -3,8 +3,8 @@ const SITE = {
   ga: 'G-2THEDXR23Q',        // Google Analytics 4
   ads: '',       // Google Ads, AW-XXXXXXX
   adsLead: '',   // the label of the Ads conversion for a sent form
-  clarity: '',   // Microsoft Clarity project id
-  inbox: '',     // address of the lead inbox (lead-inbox/Code.gs)
+  clarity: '101mchm59rd',   // Microsoft Clarity project id
+  inbox: 'https://script.google.com/macros/s/AKfycbyj73CkJBuSyrNeqH2_ue5r4Ngw30MszKZwKHQt6MWh1f0Wuwuly_LUhTZuPBIC-giR/exec',   // address of the lead inbox (lead-inbox/Code.gs)
 };
 if (['localhost', '127.0.0.1'].includes(location.hostname)) Object.assign(SITE, { ga: '', ads: '', clarity: '', inbox: 'http://localhost:8091/' });   // test visits are not counted
 
