@@ -1,8 +1,8 @@
 /* Visitor measurement and the message inbox. Anything left empty here stays switched off. */
 const SITE = {
   ga: 'G-2THEDXR23Q',        // Google Analytics 4
-  ads: '',       // Google Ads, AW-XXXXXXX
-  adsLead: '',   // the label of the Ads conversion for a sent form
+  ads: 'AW-18492113872',       // Google Ads, AW-XXXXXXX
+  adsLead: 'VLBbCP3am9kdENCH3fFE',   // the label of the Ads conversion for a sent form
   clarity: '101mchm59rd',   // Microsoft Clarity project id
   inbox: 'https://script.google.com/macros/s/AKfycbyj73CkJBuSyrNeqH2_ue5r4Ngw30MszKZwKHQt6MWh1f0Wuwuly_LUhTZuPBIC-giR/exec',   // address of the lead inbox (lead-inbox/Code.gs)
 };
