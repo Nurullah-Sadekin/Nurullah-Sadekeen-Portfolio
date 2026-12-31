@@ -6,10 +6,11 @@ Clients can book five services: build a new app, fix or finish an app, add payme
 
 ## Pages
 
-- [Home](https://nurullahsadekeen.online/): short introduction, three apps and the booking form
-- [Work](https://nurullahsadekeen.online/work.html): eight main projects with role, dates and store links, then the full project list
-- [Services](https://nurullahsadekeen.online/services.html): what each service covers and how the work goes
-- [About](https://nurullahsadekeen.online/about.html): experience, contract work, tools and education
+- [Home](https://nurullahsadekeen.com/): short introduction, three apps and the booking form
+- [Work](https://nurullahsadekeen.com/work.html): eight main projects with role, dates and store links, then the full project list
+- [Services](https://nurullahsadekeen.com/services.html): what each service covers and how the work goes
+- [App publishing](https://nurullahsadekeen.com/publish-app.html): Google Play and App Store submission, $99 for one store, $199 for both
+- [About](https://nurullahsadekeen.com/about.html): experience, contract work, tools and education
 
 ## Profiles
 
